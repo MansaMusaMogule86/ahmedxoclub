@@ -340,29 +340,30 @@ export const SILOS: Silo[] = [
     en: {
       title: "Dubai Nightclub Entertainment: What to Expect From 11 PM to 4 AM",
       subtitle:
-        "How the entertainment side of a Dubai club night actually works — the formats, the arc of the evening and how line-ups are announced.",
+        "How the entertainment side of a Dubai club night actually works — the resident trio, the formats and the arc of the evening.",
       intro:
-        "Entertainment in a Dubai club is more than one DJ on a podium: it is the arc of the room across five hours. At XO Club Dubai — Mezzanine Floor, Radisson Blu Hotel, Dubai Waterfront, Business Bay — the programme runs nightly from 11:00 PM to 4:00 AM across Hip-Hop, R&B, Commercial and Arabic/Khaliji, with celebrated guest appearances announced in advance rather than promised on a flyer.",
+        "Entertainment in a Dubai club is more than one DJ on a podium: it is the arc of the room across five hours. At XO Club Dubai — Mezzanine Floor, Radisson Blu Hotel, Dubai Waterfront, Business Bay — three resident DJs share the decks nightly from 11:00 PM to 4:00 AM across Hip-Hop, R&B, Commercial and Arabic/Khaliji. Same trio every night, with special nights and guest appearances announced in advance rather than promised on a flyer.",
       body: [
+        "The residents: XO runs three resident DJs and they play every night — the line-up does not rotate and does not change by weekday, so the room sounds like XO whichever evening you walk in. There is no 'Saturday DJ' versus 'Tuesday DJ' guesswork.",
         "The formats: four are programmed as standing parts of the night — Hip-Hop, R&B, Commercial and Arabic/Khaliji. Because they are scheduled rather than rotated weekly, you do not have to guess which night suits you: the room moves through the same arc whatever evening you visit.",
         "The arc of the evening: doors open at 11:00 PM and early tables fill first. The floor tightens by midnight, energy peaks roughly between 12:30 and 2:00 AM, and the final Khaliji stretch carries the room to the 4:00 AM close. Entertainers, dance moments and celebration spotlights are timed around that peak rather than scattered across the night.",
-        "Guest appearances: rather than publishing a fixed weekly schedule that changes, XO announces guest DJs, live sets and themed evenings on WhatsApp first — so what you are told is what is happening. Ask what is on before you book on +971503737162, and you will get the real programme for that date.",
-        "What you will not find: invented headliner names or line-ups that never play. XO publishes a name only when it is confirmed. If a night is still being finalised, the team will tell you that too — and hold your table either way.",
+        "Special nights: the resident trio is the constant — themed evenings, live sets and guest appearances are extras announced on WhatsApp first, so what you are told is what is happening. Ask what is on before you book on +971503737162.",
+        "What you will not find: invented headliner names or line-ups that never play. XO publishes a guest name only when it is confirmed — and the three resident DJs are on the decks either way.",
       ],
       stats: [
         { value: "5 hours", label: "of programme, 11 PM – 4 AM, nightly" },
+        { value: "3 resident DJs", label: "the same trio every night" },
         { value: "4 formats", label: "Hip-Hop · R&B · Commercial · Khaliji" },
-        { value: "WhatsApp first", label: "line-ups announced before the date" },
         { value: "Daily", label: "open 7 days a week" },
       ],
       faqs: [
         {
           q: "What kind of entertainment does a Dubai nightclub programme?",
-          a: "Typically a resident DJ format with guest appearances, dance moments and celebration spotlights. At XO Club Dubai the programme runs 11 PM–4 AM nightly across Hip-Hop, R&B, Commercial and Arabic/Khaliji, with guest DJs, live sets and themed evenings announced on WhatsApp +971503737162 before the date.",
+          a: "Typically a resident DJ format with guest appearances, dance moments and celebration spotlights. At XO Club Dubai three resident DJs — the same trio every night — run the programme 11 PM–4 AM across Hip-Hop, R&B, Commercial and Arabic/Khaliji, with special nights and guest appearances announced on WhatsApp +971503737162 before the date.",
         },
         {
           q: "How do I find out who is playing at XO Club Dubai?",
-          a: "Message the official line, +971503737162. XO does not publish a fixed weekly schedule; confirmed guest DJs, live sets and themed nights are announced on WhatsApp first, and the team will tell you exactly what is programmed for your date.",
+          a: "Three resident DJs play every night, so there is no rotating line-up to check: the same trio holds the decks 11 PM–4 AM, seven nights a week. For a specific themed night or guest appearance, message the official line, +971503737162 — the team will tell you exactly what is programmed for your date.",
         },
         {
           q: "What time is the entertainment peak at XO Club Dubai?",
@@ -372,9 +373,9 @@ export const SILOS: Silo[] = [
     },
     ar: {
       title: "فنون السهر في نوادي دبي: ما تتوقعه من 11 مساءً حتى 4 صباحاً",
-      subtitle: "كيف يعمل الجانب الفني في ليلة نادٍ بدبي — التشكيلات، ومسار الليلة، وكيف تُعلن الأسماء.",
+      subtitle: "كيف يعمل الجانب الفني في ليلة نادٍ بدبي — الثلاثي المقيم، والأنماط، ومسار الليلة.",
       intro:
-        "الفنون في نادي دبي أكثر من منسق أغانٍ واحد: إنها مسار القاعة على مدى خمس ساعات. في إكس أو كلوب دبي — الطابق الأوسط، فندق راديسون بلو دبي ووترفرنت، الخليج التجاري — يمتد البرنامج يومياً من 11 مساءً حتى 4 صباحاً عبر الهيب هوب والآر أند بي والكوميرشال والعربي/الخليجي، مع إعلان الضيوف مسبقاً بدلاً من الوعود على المنشورات.",
+        "الفنون في نادي دبي أكثر من منسق أغانٍ واحد: إنها مسار القاعة على مدى خمس ساعات. في إكس أو كلوب دبي — الطابق الأوسط، فندق راديسون بلو دبي ووترفرنت، الخليج التجاري — ثلاثة منسقي أغانٍ مقيمين يتناوبون على الأجهزة كل ليلة من 11 مساءً حتى 4 صباحاً عبر الهيب هوب والآر أند بي والكوميرشال والعربي/الخليجي. نفس الثلاثي كل ليلة، مع إعلان الليالي الخاصة والعروض الضيفة مسبقاً بدلاً من الوعود على المنشورات.",
     },
   },
   {

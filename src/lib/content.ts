@@ -61,12 +61,12 @@ export const en = {
   },
   tonight: {
     kicker: "Tonight at XO",
-    title: "The night is set. The name drops soon.",
+    title: "Three resident DJs. The same trio, every night.",
     subtitle:
-      "XO runs a high-energy program of international guest DJs and Khaleeji headliners. Tonight's lineup is announced first on WhatsApp — and tables are already moving: +971 50 373 7162.",
+      "XO's three resident DJs take the decks from 11 PM to 4 AM — the same trio every night of the week, never a rotating line-up. Tables are open right now: +971 50 373 7162.",
     tonightBadge: "Tonight · 11 PM – 4 AM",
     theme: "Theme",
-    guest: "Special Guest",
+    guest: "Resident DJs",
     date: "Date",
     time: "Time",
     reserveTonight: "Reserve for Tonight",
@@ -75,10 +75,12 @@ export const en = {
     comingSoon: "Coming Soon",
     signatureTitle: "The XO Signature Night",
     signatureDesc:
-      "Hip-Hop, R&B, Commercial and Arabic/Khaliji anthems on one floor — the format that fills the room till 4 AM. Every night is the signature night at XO.",
+      "Hip-Hop, R&B, Commercial and Arabic/Khaliji anthems on one floor — the format that fills the room till 4 AM, held by the same three resident DJs every night.",
     reserveSignature: "Reserve the Signature Night",
-    announcedFirst: "Lineups drop on WhatsApp first — +971 50 373 7162",
-    programPending: "Final program announced on the day — tables are open now",
+    residentsValue: "3 resident DJs · the same trio every night",
+    residentsNote: "The same three resident DJs every night — no rotating line-up.",
+    askWhatsapp: "Ask about tonight on WhatsApp",
+    programPending: "The same three resident DJs every night — tables are open now",
   },
   why: {
     kicker: "Why XO Club",
@@ -122,7 +124,7 @@ export const en = {
     kicker: "The Sound of XO",
     title: "Four formats. One dance floor.",
     subtitle:
-      "XO's DJs run the full Dubai spectrum — US hip-hop and R&B hooks into commercial anthems, then the Khaleeji classics that take the room home at 3 AM.",
+      "The same three resident DJs run the full Dubai spectrum every night — US hip-hop and R&B hooks into commercial anthems, then the Khaleeji classics that take the room home at 3 AM.",
     genres: [
       { name: "Hip-Hop", desc: "Trap heavyweight anthems & club bangers" },
       { name: "R&B", desc: "Smooth late-night slow-burners" },
@@ -155,7 +157,7 @@ export const en = {
     kicker: "Upcoming Experiences",
     title: "The XO events calendar",
     subtitle:
-      "Guest DJs, themed nights and headline takeovers — announced first on WhatsApp +971 50 373 7162. Reserve before the room fills.",
+      "Every night runs on the same three resident DJs; special nights and guest appearances sit on top — announced first on WhatsApp +971 50 373 7162. Reserve before the room fills.",
     reserve: "Reserve",
     empty:
       "New experiences are announced on WhatsApp first — message +971 50 373 7162 and be the first to know.",
@@ -357,12 +359,12 @@ export const ar: Dictionary = {
   },
   tonight: {
     kicker: "الليلة في إكس أو",
-    title: "الليلة جاهزة، والاسم يُكشف قريباً",
+    title: "ثلاثة منسقي أغانٍ مقيمين. نفس الثلاثي كل ليلة.",
     subtitle:
-      "يقدم إكس أو برنامجاً عالي الطاقة من نجوم عالميين وفنانين خليجيين. تشكيلة الليلة تُعلن أولاً على واتساب — والطاولات تُحجز الآن: +971 50 373 7162.",
+      "ثلاثة منسقي أغانٍ مقيمين في إكس أو يمسكون الأجهزة من 11 مساءً حتى 4 صباحاً — نفس الثلاثي كل ليلة، بلا تبديل أو تشكيلات متغيرة. الطاولات مفتوحة الآن: +971 50 373 7162.",
     tonightBadge: "الليلة · 11 مساءً – 4 صباحاً",
     theme: "الثيم",
-    guest: "ضيف مميز",
+    guest: "منسقو الأغاني المقيمون",
     date: "التاريخ",
     time: "الوقت",
     reserveTonight: "احجز لليلة اليوم",
@@ -371,10 +373,12 @@ export const ar: Dictionary = {
     comingSoon: "قريباً",
     signatureTitle: "ليلة إكس أو المميزة",
     signatureDesc:
-      "هيب هوب، آر أند بي، كوميرشال وكلاسيكيات خليجية على أرضية واحدة — التشكيلة التي تملأ القاعة حتى 4 صباحاً. كل ليلة في إكس أو ليلة مميزة.",
+      "هيب هوب، آر أند بي، كوميرشال وكلاسيكيات خليجية على أرضية واحدة — التشكيلة التي تملأ القاعة حتى 4 صباحاً، مع نفس الثلاثي المقيم كل ليلة.",
     reserveSignature: "احجز الليلة المميزة",
-    announcedFirst: "التشكيلات تُعلن أولاً على واتساب — +971 50 373 7162",
-    programPending: "البرنامج النهائي يُعلن في نفس اليوم — الطاولات مفتوحة الآن",
+    residentsValue: "3 منسقين مقيمين · نفس الثلاثي كل ليلة",
+    residentsNote: "نفس ثلاثة منسقي الأغاني المقيمين كل ليلة — بلا تبديل.",
+    askWhatsapp: "اسأل عن الليلة على واتساب",
+    programPending: "نفس ثلاثة المنسقين المقيمين كل ليلة — الطاولات مفتوحة الآن",
   },
   why: {
     kicker: "لماذا إكس أو",
@@ -418,7 +422,7 @@ export const ar: Dictionary = {
     kicker: "صوت إكس أو",
     title: "أربعة أنماط. أرضية رقص واحدة.",
     subtitle:
-      "دي جي إكس أو يشغّلون طيف دبي الكامل — من هيب هوب وآر أند بي الأمريكي إلى الأغاني العالمية، ثم الكلاسيكيات الخليجية التي تختم الليلة حتى 4 صباحاً.",
+      "نفس ثلاثة منسقي أغانٍ مقيمين يشغّلون طيف دبي الكامل كل ليلة — من هيب هوب وآر أند بي الأمريكي إلى الأغاني العالمية، ثم الكلاسيكيات الخليجية التي تختم الليلة حتى 4 صباحاً.",
     genres: [
       { name: "هيب هوب", desc: "أنثم التراب الثقيلة وأغاني الكلوب" },
       { name: "آر أند بي", desc: "إيقاعات ناعمة لسهر متأخر" },
@@ -451,7 +455,7 @@ export const ar: Dictionary = {
     kicker: "التجارب القادمة",
     title: "تقويم فعاليات إكس أو",
     subtitle:
-      "نجوم ضيوف، ليالي ثيمات، وعروض كبرى — تُعلن أولاً على واتساب +971 50 373 7162. احجز قبل اكتمال القاعة.",
+      "كل ليلة مع نفس ثلاثة المنسقين المقيمين، والليالي الخاصة والعروض الضيفة تأتي فوقهم — تُعلن أولاً على واتساب +971 50 373 7162. احجز قبل اكتمال القاعة.",
     reserve: "احجز",
     empty: "التجارب الجديدة تُعلن أولاً على واتساب — راسلنا +971 50 373 7162 وكن أول من يعلم.",
     featured: "الرئيسية",

@@ -49,6 +49,12 @@ export interface PremiumCopy {
     residents: string;
     dancers: string;
     slot: string;
+    /** Label for the three fixed resident-DJ slots. */
+    slotDj: string;
+    /** The trio plays every night — a fixed brand fact, never a placeholder. */
+    everyNight: string;
+    nightlyTime: string;
+    residentsNote: string;
     fields: {
       name: string;
       bio: string;
@@ -105,10 +111,14 @@ export const PREMIUM: { en: PremiumCopy; ar: PremiumCopy } = {
       kicker: "Entertainment",
       title: "The XO stage",
       subtitle:
-        "Resident DJs and the XO dance troupe hold the floor from 11 PM to 4 AM. Every profile below is published only with management-approved details — no invented line-ups, ever.",
+        "Three resident DJs and the XO dance troupe hold the floor from 11 PM to 4 AM — the same trio every night, never a rotating line-up. Every profile below is published only with management-approved details.",
       residents: "Resident DJs",
       dancers: "XO Dancers",
       slot: "Performer slot",
+      slotDj: "Resident DJ",
+      everyNight: "Every night",
+      nightlyTime: "11:00 PM – 4:00 AM",
+      residentsNote: "The same three resident DJs every night — the trio does not change.",
       fields: {
         name: "Name",
         bio: "Biography",
@@ -120,7 +130,7 @@ export const PREMIUM: { en: PremiumCopy; ar: PremiumCopy } = {
       tba: "To Be Announced",
       pendingPhoto: "Approved photograph pending",
       note:
-        "XO Club Dubai does not invent performers or weekly schedules. Line-ups are confirmed on WhatsApp +971 50 373 7162 — ask what is on tonight.",
+        "XO Club Dubai does not invent performers. Names, biographies and photographs are published only once management approves them — the three resident slots below still play every night. Ask about tonight on WhatsApp +971 50 373 7162.",
     },
     experiences: {
       kicker: "VIP & Experiences",
@@ -191,10 +201,14 @@ export const PREMIUM: { en: PremiumCopy; ar: PremiumCopy } = {
       kicker: "الفنانون",
       title: "مسرح إكس أو",
       subtitle:
-        "منسقي الأغاني المقيمون وفرقة إكس أو الخاصة يمسكون الأرضية من 11 مساءً حتى 4 صباحاً. كل ملف يُنشر فقط ببيانات معتمدة من الإدارة — بلا أسماء أو جداول مُختلقة.",
+        "ثلاثة منسقي أغانٍ مقيمين وفرقة إكس أو الخاصة يمسكون الأرضية من 11 مساءً حتى 4 صباحاً — نفس الثلاثي كل ليلة، بلا تبديل أو تشكيلات متغيرة. كل ملف يُنشر فقط ببيانات معتمدة من الإدارة.",
       residents: "منسقو الأغاني المقيمون",
       dancers: "راقصو إكس أو",
       slot: "مكان فنان",
+      slotDj: "منسق مقيم",
+      everyNight: "كل ليلة",
+      nightlyTime: "11:00 مساءً – 4:00 صباحاً",
+      residentsNote: "نفس ثلاثة المنسقين المقيمين كل ليلة — الثلاثي لا يتغير.",
       fields: {
         name: "الاسم",
         bio: "نبذة",
@@ -206,7 +220,7 @@ export const PREMIUM: { en: PremiumCopy; ar: PremiumCopy } = {
       tba: "سيُعلن لاحقاً",
       pendingPhoto: "بانتظار صورة معتمدة",
       note:
-        "إكس أو كلوب دبي لا يختلق أسماء فنانين أو جداول أسبوعية. تُؤكَّد الأسماء على واتساب +971 50 373 7162 — اسأل عن برنامج الليلة.",
+        "إكس أو كلوب دبي لا يختلق أسماء فنانين. تُنشر الأسماء والنبذ والصور فقط بعد اعتماد الإدارة — والمنسقون الثلاثة المقيمون يعزفون كل ليلة. اسأل عن ليلة اليوم على واتساب +971 50 373 7162.",
     },
     experiences: {
       kicker: "كبار الشخصيات والتجارب",

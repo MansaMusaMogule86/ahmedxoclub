@@ -26,16 +26,18 @@ function PlaceholderRow({
   isPlaceholder: boolean;
 }) {
   return (
-    <div className="flex items-center gap-3 border-t border-gold/10 py-3 first:border-t-0">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-gold/25 bg-gold/5 text-gold">
+    <div className="flex items-start gap-3 border-t border-gold/10 py-3 first:border-t-0">
+      <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-gold/25 bg-gold/5 text-gold">
         {icon}
       </span>
+      {/* Values WRAP instead of truncating: a long line must never be cut off
+          (and never force the card wider than the phone). */}
       <div className="min-w-0 flex-1">
         <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-cream/45">{label}</p>
         {isPlaceholder ? (
-          <p className="xo-placeholder-token mt-0.5 truncate text-[15px] font-semibold">{value}</p>
+          <p className="xo-placeholder-token mt-0.5 break-words text-[15px] font-semibold">{value}</p>
         ) : (
-          <p className="mt-0.5 truncate text-[15px] font-semibold text-cream/90" dir="auto">
+          <p className="mt-0.5 break-words text-[15px] font-semibold text-cream/90" dir="auto">
             {value}
           </p>
         )}
@@ -55,20 +57,24 @@ export function TonightAtXo() {
           <SectionHead kicker={t.tonight.kicker} title={t.tonight.title} subtitle={t.tonight.subtitle} />
         </Reveal>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-3">
+        {/* `grid-cols-1` is deliberate: the explicit single-column track is
+            minmax(0,1fr), so a card can never grow past the phone width the way
+            an implicit min-content track did (it used to push the whole page
+            105px wider than a 390px viewport). */}
+        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {/* ---- Card 1: TONIGHT (placeholder) ---- */}
           <Reveal delay={0.05}>
             <article className="xo-placeholder-card flex h-full flex-col rounded-3xl p-6 sm:p-7">
-              <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-2 rounded-full bg-crimson-gradient px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-cream shadow-[0_6px_24px_-8px_rgba(139,26,43,0.8)]">
-                  <span className="relative flex h-1.5 w-1.5">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+                <span className="inline-flex min-w-0 items-center gap-2 rounded-full bg-crimson-gradient px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-cream shadow-[0_6px_24px_-8px_rgba(139,26,43,0.8)]">
+                  <span className="relative flex h-1.5 w-1.5 shrink-0">
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cream opacity-70" />
                     <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-cream" />
                   </span>
                   {t.tonight.tonightBadge}
                 </span>
                 <span className="xo-tba-seal">
-                  <Star className="h-3 w-3" aria-hidden="true" />
+                  <Star className="h-3 w-3 shrink-0" aria-hidden="true" />
                   {t.common.tba}
                 </span>
               </div>
@@ -80,11 +86,12 @@ export function TonightAtXo() {
                   value={isAr ? "[إدراج ثيم الفعالية]" : "[Insert Event Theme]"}
                   isPlaceholder
                 />
+                {/* Fixed fact, not a placeholder: the resident trio never rotates. */}
                 <PlaceholderRow
                   icon={<Star className="h-4 w-4" />}
                   label={t.tonight.guest}
-                  value={isAr ? "[إدراج اسم الدي جي / الفنان]" : "[Insert DJ/Artist Name]"}
-                  isPlaceholder
+                  value={t.tonight.residentsValue}
+                  isPlaceholder={false}
                 />
                 <PlaceholderRow
                   icon={<Clock className="h-4 w-4" />}
@@ -109,9 +116,9 @@ export function TonightAtXo() {
           {/* ---- Card 2: THIS WEEKEND (placeholder) ---- */}
           <Reveal delay={0.12}>
             <article className="xo-placeholder-card flex h-full flex-col rounded-3xl p-6 sm:p-7">
-              <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-gold-light">
-                  <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+                <span className="inline-flex min-w-0 items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-gold-light">
+                  <CalendarDays className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   {t.tonight.weekendBadge}
                 </span>
                 <span className="xo-tba-seal">{t.tonight.comingSoon}</span>
@@ -130,17 +137,14 @@ export function TonightAtXo() {
                   value={isAr ? "[إدراج التاريخ]" : "[Insert Date]"}
                   isPlaceholder
                 />
+                {/* The trio does not change at the weekend either. */}
                 <PlaceholderRow
                   icon={<Users className="h-4 w-4" />}
                   label={t.tonight.guest}
-                  value={
-                    isAr
-                      ? "ضيف مميز: [إدراج اسم الفنان] — قريباً"
-                      : "Special Guest: [Artist Name] — Coming Soon"
-                  }
-                  isPlaceholder
+                  value={t.tonight.residentsValue}
+                  isPlaceholder={false}
                 />
-                <p className="mt-4 text-xs leading-relaxed text-cream/50">{t.tonight.announcedFirst}</p>
+                <p className="mt-4 text-xs leading-relaxed text-cream/50">{t.tonight.residentsNote}</p>
               </div>
 
               <a
@@ -166,6 +170,9 @@ export function TonightAtXo() {
               </span>
               <h3 className="relative mt-5 font-display text-2xl font-black text-cream">{t.tonight.signatureTitle}</h3>
               <p className="relative mt-3 flex-1 text-sm leading-relaxed text-cream/65">{t.tonight.signatureDesc}</p>
+              <p className="relative mt-4 text-xs font-semibold text-gold-light/90">
+                {t.tonight.residentsValue}
+              </p>
               <ul className="relative mt-4 flex flex-wrap gap-2" aria-label={t.trust.music}>
                 {(isAr
                   ? ["هيب هوب", "آر أند بي", "كوميرشال", "خليجي"]
@@ -190,12 +197,12 @@ export function TonightAtXo() {
         </div>
 
         <Reveal delay={0.25}>
-          <div className="mt-8 flex justify-center">
+          <div className="mt-8 flex justify-center px-2">
             <WhatsAppButton
               size="default"
               variant="outline"
               message={WA_MESSAGES.general}
-              label={t.tonight.announcedFirst}
+              label={t.tonight.askWhatsapp}
             />
           </div>
         </Reveal>

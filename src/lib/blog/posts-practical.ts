@@ -212,7 +212,7 @@ export const PRACTICAL_POSTS: BlogPost[] = [
     metaTitle:
       "Ladies Night at XO Club Dubai | Book +971503737162",
     metaDescription:
-      "Is there a ladies night at XO Club Dubai? Themed ladies nights and group offers are announced on WhatsApp first — XO does not publish a fixed weekly schedule. Book +971503737162.",
+      "Is there a ladies night at XO Club Dubai? Dubai ladies nights and group offers at XO Club Dubai are announced on WhatsApp first — the same three resident DJs play every night. Book +971503737162.",
     targetKeyword: "xo club dubai ladies night",
     secondaryKeywords: [
       "ladies night dubai",
@@ -220,14 +220,14 @@ export const PRACTICAL_POSTS: BlogPost[] = [
       "women friendly nightclub dubai",
     ],
     excerpt:
-      "XO does not publish a fixed weekly schedule — ladies nights, themed evenings and group offers are announced on WhatsApp first. Here is how to find tonight's format.",
+      "XO runs the same three resident DJs every night — ladies nights, themed evenings and group offers are announced on WhatsApp first. Here is how to find tonight's format.",
     pubDate: "2026-10-24",
     readMinutes: 4,
     heroImage: "/images/crowd.png",
     quickAnswer:
-      "XO Club Dubai does not publish a fixed weekly schedule, so themed ladies nights and group offers are announced on WhatsApp +971503737162 first — message the team to hear what is running tonight or this week. Every night, however, the venue is open 7 days a week from 11:00 PM to 4:00 AM at Radisson Blu Hotel, Dubai Waterfront, Business Bay, with a smart-elegant dress code, 21+ entry and a mixed, hotel-grade crowd.",
+      "XO Club Dubai runs the same three resident DJs every night — there is no rotating weekly line-up — so themed ladies nights and group offers are announced on WhatsApp +971503737162 first — message the team to hear what is running tonight or this week. Every night, however, the venue is open 7 days a week from 11:00 PM to 4:00 AM at Radisson Blu Hotel, Dubai Waterfront, Business Bay, with a smart-elegant dress code, 21+ entry and a mixed, hotel-grade crowd.",
     keyTakeaways: [
-      "No fixed weekly schedule — ladies nights and themes drop on WhatsApp +971503737162",
+      "Same three resident DJs every night — ladies nights and themes drop on WhatsApp +971503737162",
       "XO is open 7 days a week, 11:00 PM – 4:00 AM, all year",
       "21+ with valid ID, smart-elegant dress code, hotel-grade security",
       "Groups of women are seated with a dedicated VIP hostess on reserved tables",
@@ -239,11 +239,11 @@ export const PRACTICAL_POSTS: BlogPost[] = [
         blocks: [
           {
             kind: "p",
-            text: "XO Club Dubai deliberately does not publish a rigid weekly schedule. Special formats — ladies nights, live Arabic sets, guest DJ nights and themed evenings — are announced on WhatsApp first and confirmed with you before you book, so you are never sold a night that is not happening.",
+            text: "XO Club Dubai deliberately does not publish a rigid weekly schedule, because there is nothing to rotate: the same three resident DJs hold the decks every night. Special formats — ladies nights, live Arabic sets, guest DJ nights and themed evenings — are announced on WhatsApp first and confirmed with you before you book, so you are never sold a night that is not happening.",
           },
           {
             kind: "callout",
-            label: "How to hear the lineup first",
+            label: "How to hear the theme first",
             text: "Message the official line +971503737162 and ask what is running tonight or this week. You will get the real format in writing, plus the table options and your minimum spend for that specific night.",
           },
         ],
@@ -283,7 +283,7 @@ export const PRACTICAL_POSTS: BlogPost[] = [
     faqs: [
       {
         q: "Is there a ladies night at XO Club Dubai?",
-        a: "XO Club Dubai does not publish a fixed weekly schedule, so special ladies nights and themed evenings are announced on WhatsApp +971503737162 first. Message the team to hear what is running tonight or this week — and every night the venue is open 7 days a week from 11 PM to 4 AM.",
+        a: "XO Club Dubai plays the same three resident DJs every night and publishes no rotating weekly schedule, so special ladies nights and themed evenings are announced on WhatsApp +971503737162 first. Message the team to hear what is running tonight or this week — and every night the venue is open 7 days a week from 11 PM to 4 AM.",
       },
       {
         q: "Is XO Club Dubai a good venue for a group of women?",
